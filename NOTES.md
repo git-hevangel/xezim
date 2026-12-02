@@ -1,4 +1,4 @@
-# xezim technical notes
+ # xezim technical notes
 
 Release notes, verified workloads and compliance results. The user guide is
 in [docs/user-guide.md](docs/user-guide.md); building and contributing are in
